@@ -7,7 +7,7 @@
       "lastAlertedCrossTime": "2026-10-02T16:00:00Z"
     },
     "ARM:call": {
-      "lastAlertedCrossTime": "2026-10-28T16:00:00Z"
+      "lastAlertedCrossTime": "2026-12-03T15:00:00Z"
     },
     "BAC:call": {
       "lastAlertedCrossTime": "2026-11-27T16:00:00Z"
@@ -97,7 +97,7 @@
       "lastAlertedCrossTime": "2026-10-20T19:00:00Z"
     },
     "SNDK:call": {
-      "lastAlertedCrossTime": "2026-11-27T17:00:00Z"
+      "lastAlertedCrossTime": "2026-12-03T14:00:00Z"
     },
     "CRWV:call": {
       "lastAlertedCrossTime": "2026-11-10T20:00:00Z"
@@ -157,7 +157,7 @@
       "lastAlertedCrossTime": "2026-11-03T19:00:00Z"
     },
     "COST:call": {
-      "lastAlertedCrossTime": "2026-10-30T15:00:00Z"
+      "lastAlertedCrossTime": "2026-12-03T14:00:00Z"
     },
     "DELL:call": {
       "lastAlertedCrossTime": "2026-11-11T16:00:00Z"
@@ -172,7 +172,7 @@
       "lastAlertedCrossTime": "2026-10-09T20:00:00Z"
     },
     "CRWD:call": {
-      "lastAlertedCrossTime": "2026-09-29T17:00:00Z"
+      "lastAlertedCrossTime": "2026-12-03T14:00:00Z"
     },
     "NBIS:call": {
       "lastAlertedCrossTime": "2026-10-27T17:00:00Z"
@@ -223,7 +223,7 @@
       "lastAlertedCrossTime": "2026-11-12T20:00:00Z"
     },
     "NVO:call": {
-      "lastAlertedCrossTime": "2026-10-07T19:00:00Z"
+      "lastAlertedCrossTime": "2026-12-03T14:00:00Z"
     },
     "Z:call": {
       "lastAlertedCrossTime": "2026-10-08T18:00:00Z"
@@ -316,5 +316,5 @@
       "lastAlertedCrossTime": "2026-12-01T17:00:00Z"
     }
   },
-  "lastRun": "2026-12-02T11:57:06.009Z"
+  "lastRun": "2026-12-03T16:02:02.446Z"
 }
