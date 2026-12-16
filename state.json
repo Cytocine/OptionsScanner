@@ -163,7 +163,7 @@
       "lastAlertedCrossTime": "2026-11-11T16:00:00Z"
     },
     "MRVL:call": {
-      "lastAlertedCrossTime": "2026-12-09T21:00:00Z"
+      "lastAlertedCrossTime": "2026-12-15T18:00:00Z"
     },
     "RIVN:call": {
       "lastAlertedCrossTime": "2026-11-25T20:00:00Z"
@@ -262,7 +262,7 @@
       "lastAlertedCrossTime": "2026-12-14T15:00:00Z"
     },
     "RKLB:call": {
-      "lastAlertedCrossTime": "2026-10-26T15:00:00Z"
+      "lastAlertedCrossTime": "2026-12-15T16:00:00Z"
     },
     "TTD:call": {
       "lastAlertedCrossTime": "2026-12-09T19:00:00Z"
@@ -319,5 +319,5 @@
       "lastAlertedCrossTime": "2026-12-09T16:00:00Z"
     }
   },
-  "lastRun": "2026-12-15T10:57:28.558Z"
+  "lastRun": "2026-12-16T06:45:02.912Z"
 }
