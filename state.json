@@ -25,7 +25,7 @@
       "lastAlertedCrossTime": "2026-11-18T19:00:00Z"
     },
     "HIMS:call": {
-      "lastAlertedCrossTime": "2026-10-09T18:00:00Z"
+      "lastAlertedCrossTime": "2026-12-17T19:00:00Z"
     },
     "NOW:call": {
       "lastAlertedCrossTime": "2026-10-14T19:00:00Z"
@@ -103,7 +103,7 @@
       "lastAlertedCrossTime": "2026-12-16T19:00:00Z"
     },
     "IONQ:call": {
-      "lastAlertedCrossTime": "2026-12-17T17:00:00Z"
+      "lastAlertedCrossTime": "2026-12-17T18:00:00Z"
     },
     "USAR:call": {
       "lastAlertedCrossTime": "2026-09-21T17:00:00Z"
@@ -118,13 +118,13 @@
       "lastAlertedCrossTime": "2026-12-17T16:00:00Z"
     },
     "SOFI:call": {
-      "lastAlertedCrossTime": "2026-12-09T18:00:00Z"
+      "lastAlertedCrossTime": "2026-12-17T19:00:00Z"
     },
     "WMT:call": {
       "lastAlertedCrossTime": "2026-10-29T16:00:00Z"
     },
     "ASTS:call": {
-      "lastAlertedCrossTime": "2026-09-22T17:00:00Z"
+      "lastAlertedCrossTime": "2026-12-17T19:00:00Z"
     },
     "MRK:call": {
       "lastAlertedCrossTime": "2026-11-04T20:00:00Z"
@@ -232,7 +232,7 @@
       "lastAlertedCrossTime": "2026-11-02T15:00:00Z"
     },
     "MSFT:call": {
-      "lastAlertedCrossTime": "2026-10-09T17:00:00Z"
+      "lastAlertedCrossTime": "2026-12-17T19:00:00Z"
     },
     "PCG:call": {
       "lastAlertedCrossTime": "2026-12-16T17:00:00Z"
@@ -241,7 +241,7 @@
       "lastAlertedCrossTime": "2026-11-25T17:00:00Z"
     },
     "F:call": {
-      "lastAlertedCrossTime": "2026-12-11T18:00:00Z"
+      "lastAlertedCrossTime": "2026-12-17T20:00:00Z"
     },
     "T:call": {
       "lastAlertedCrossTime": "2026-11-11T17:00:00Z"
@@ -286,7 +286,7 @@
       "lastAlertedCrossTime": "2026-11-02T14:00:00Z"
     },
     "CLSK:call": {
-      "lastAlertedCrossTime": "2026-12-17T18:00:00Z"
+      "lastAlertedCrossTime": "2026-12-17T19:00:00Z"
     },
     "GME:call": {
       "lastAlertedCrossTime": "2026-11-06T20:00:00Z"
@@ -319,5 +319,5 @@
       "lastAlertedCrossTime": "2026-12-09T16:00:00Z"
     }
   },
-  "lastRun": "2026-12-17T18:35:36.353Z"
+  "lastRun": "2026-12-17T22:59:15.622Z"
 }
