@@ -28,7 +28,7 @@
       "lastAlertedCrossTime": "2026-12-18T18:00:00Z"
     },
     "NOW:call": {
-      "lastAlertedCrossTime": "2026-10-14T19:00:00Z"
+      "lastAlertedCrossTime": "2026-12-31T20:00:00Z"
     },
     "PLTR:call": {
       "lastAlertedCrossTime": "2026-11-23T20:00:00Z"
@@ -151,7 +151,7 @@
       "lastAlertedCrossTime": "2026-12-24T17:00:00Z"
     },
     "TSLA:call": {
-      "lastAlertedCrossTime": "2026-09-24T17:00:00Z"
+      "lastAlertedCrossTime": "2026-12-31T18:00:00Z"
     },
     "BE:call": {
       "lastAlertedCrossTime": "2026-11-03T19:00:00Z"
@@ -331,5 +331,5 @@
       "lastAlertedCrossTime": "2026-12-28T19:00:00Z"
     }
   },
-  "lastRun": "2026-12-31T01:16:09.117Z"
+  "lastRun": "2026-12-31T20:39:46.993Z"
 }
