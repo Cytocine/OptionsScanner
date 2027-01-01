@@ -316,7 +316,7 @@
       "lastAlertedCrossTime": "2026-12-09T17:00:00Z"
     },
     "SLS:call": {
-      "lastAlertedCrossTime": "2026-12-09T16:00:00Z"
+      "lastAlertedCrossTime": "2026-12-31T20:00:00Z"
     },
     "JPM:call": {
       "lastAlertedCrossTime": "2026-12-18T17:00:00Z"
@@ -331,5 +331,5 @@
       "lastAlertedCrossTime": "2026-12-28T19:00:00Z"
     }
   },
-  "lastRun": "2026-12-31T20:39:46.993Z"
+  "lastRun": "2027-01-01T20:58:40.829Z"
 }
